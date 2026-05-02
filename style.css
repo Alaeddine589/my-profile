@@ -1,0 +1,89 @@
+/
+body {
+    font-family: 'Arial', sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 0;
+}
+
+/
+.cv-container {
+    width: 85%;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/
+.cv-header {
+    background: #1e3a8a; /
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.cv-header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.cv-header p {
+    margin-top: 8px;
+}
+
+/
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    margin-top: 15px;
+}
+
+/
+.section {
+    padding: 20px 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+/
+.section h2 {
+    color: #1e3a8a; /* أزرق */
+    font-weight: bold; /* gras */
+    margin-bottom: 10px;
+    border-left: 5px solid #1e3a8a;
+    padding-left: 10px;
+}
+
+/
+.section p {
+    color: #333;
+    line-height: 1.6;
+}
+
+/
+.skills span {
+    display: inline-block;
+    background: #1e3a8a;
+    color: white;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/
+.icons a {
+    font-size: 22px;
+    margin: 10px;
+    color: #ff6600; /* برتقالي */
+    transition: 0.3s;
+}
+
+.icons a:hover {
+    color: #1e3a8a;
+    transform: scale(1.2);
+}
